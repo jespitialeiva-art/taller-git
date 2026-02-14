@@ -9,4 +9,11 @@ while (num != n)
     if (num == n) {
         console.log("tremendo ganador");
     } 
+//  ayuda en equipo , la siguinte parte realizada gracias a un compáñero :) , frío o caliente (diferencia de 2 o menos) / Teamwork, the next part completed thanks to a teammate :) , hot or cold (difference of 2 or less)
+    else if (Math.abs(n - num) <= 2) {
+        console.log("caliente");
+    } 
+    else {
+        console.log("frio");
+    }
 }
